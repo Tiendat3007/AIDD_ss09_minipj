@@ -6,6 +6,7 @@
 - `node scripts/try.js borrow S03 BD05`: chạy thử tạo phiếu mượn trên bản sao dữ liệu.
 - `node scripts/try.js return PM004`: chạy thử trả sách trên bản sao dữ liệu.
 - `node scripts/try.js overdue`: chạy thử xem phiếu quá hạn trên bản sao dữ liệu.
+- `node scripts/try.js search mang`: chạy thử tìm kiếm sách theo tên hoặc tác giả (không dấu).
 - Cú pháp chạy trực tiếp: `node src/app.js <lệnh> [tham số]`.
 
 ## Cấu trúc thư mục
