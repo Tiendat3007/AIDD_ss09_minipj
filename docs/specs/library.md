@@ -1,6 +1,6 @@
 # Spec: Quản lý mượn trả và tìm kiếm sách thư viện câu lạc bộ
 
-Người duyệt: Bùi Tuấn Giang · Trạng thái: đã duyệt
+Người duyệt: Phạm Huỳnh Tiến Đạt · Trạng thái: đã duyệt
 
 ## User story
 
